@@ -1,6 +1,6 @@
 
 import os
-from flask import Flask, request, render_template
+from flask import Flask, request, render_template, redirect, url_for
 import mysql.connector
 
 app = Flask(__name__)
@@ -23,7 +23,7 @@ def get_connection():
 
 @app.route('/')
 def Home():
-    return render_template('register.html')
+    return redirect(url_for('Home'))
 
 
 # API for creating a new student
