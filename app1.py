@@ -16,7 +16,8 @@ def get_connection():
             os.path.dirname(__file__), "ca.pem"
         ),
         ssl_verify_cert=True,
-        ssl_verify_identity=True
+        ssl_verify_identity=True,
+        connection_timeout=10
     )
     return conn
 
