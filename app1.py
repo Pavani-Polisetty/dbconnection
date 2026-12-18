@@ -3,9 +3,6 @@ import os
 from flask import Flask, request, render_template
 import mysql.connector
 
-
-import mysql.connector
-
 app = Flask(__name__)
 
 def get_connection():
